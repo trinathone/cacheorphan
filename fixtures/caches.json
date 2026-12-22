@@ -1,0 +1,68 @@
+{
+  "total_count": 7,
+  "actions_caches": [
+    {
+      "id": 101,
+      "ref": "refs/heads/main",
+      "key": "Linux-npm-aaa111",
+      "version": "v101",
+      "last_accessed_at": "2026-12-18T12:00:00Z",
+      "created_at": "2026-12-18T10:00:00Z",
+      "size_in_bytes": 1073741824
+    },
+    {
+      "id": 102,
+      "ref": "refs/heads/main",
+      "key": "Linux-cargo-bbb222",
+      "version": "v102",
+      "last_accessed_at": "2026-12-17T12:00:00Z",
+      "created_at": "2026-12-17T10:00:00Z",
+      "size_in_bytes": 536870912
+    },
+    {
+      "id": 103,
+      "ref": "refs/pull/41/merge",
+      "key": "Linux-npm-aaa111",
+      "version": "v103",
+      "last_accessed_at": "2026-12-19T12:00:00Z",
+      "created_at": "2026-12-19T10:00:00Z",
+      "size_in_bytes": 1073741824
+    },
+    {
+      "id": 104,
+      "ref": "refs/pull/41/merge",
+      "key": "Linux-npm-ccc333",
+      "version": "v104",
+      "last_accessed_at": "2026-12-19T13:00:00Z",
+      "created_at": "2026-12-19T11:00:00Z",
+      "size_in_bytes": 1610612736
+    },
+    {
+      "id": 105,
+      "ref": "refs/pull/57/merge",
+      "key": "Linux-npm-ddd444",
+      "version": "v105",
+      "last_accessed_at": "2026-12-20T12:00:00Z",
+      "created_at": "2026-12-20T10:00:00Z",
+      "size_in_bytes": 2147483648
+    },
+    {
+      "id": 106,
+      "ref": "refs/heads/stack/x",
+      "key": "build-stack/x-9f8e7d",
+      "version": "v106",
+      "last_accessed_at": "2026-12-21T12:00:00Z",
+      "created_at": "2026-12-21T10:00:00Z",
+      "size_in_bytes": 2147483648
+    },
+    {
+      "id": 107,
+      "ref": "refs/heads/stack/x",
+      "key": "Linux-npm-aaa111",
+      "version": "v107",
+      "last_accessed_at": "2026-12-21T12:30:00Z",
+      "created_at": "2026-12-21T10:30:00Z",
+      "size_in_bytes": 1073741824
+    }
+  ]
+}

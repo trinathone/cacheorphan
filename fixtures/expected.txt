@@ -1,0 +1,23 @@
+cacheorphan scan
+default branch: main
+workflows: 4, composite actions: 0, cache saving steps: 4
+
+.github/workflows/ci.yml
+  line 12  high   ORPHAN-PR-SAVE  job test step 2 (actions/cache@v4)
+      saves on pull_request; the entry lands on refs/pull/N/merge and only reruns of that PR can restore it
+
+.github/workflows/pr-only.yml
+  line 2  high   NO-DEFAULT-WARM  
+      workflow saves cache but no trigger can run it on main (no push including it, no schedule, no workflow_dispatch); the shared cache is never warmed by it
+  line 11  high   ORPHAN-PR-SAVE  job lint step 2 (actions/setup-node@v4)
+      saves on pull_request; the entry lands on refs/pull/N/merge and only reruns of that PR can restore it
+
+.github/workflows/volatile.yml
+  line 12  medium BRANCH-IN-KEY  job build step 2 (actions/cache@v4)
+      key contains github.ref_name; every ref saves its own copy
+  line 12  medium ORPHAN-BRANCH-SAVE  job build step 2 (actions/cache@v4)
+      saves on push to non-default branches; sibling branches and main cannot restore it
+  line 12  high   VOLATILE-KEY  job build step 2 (actions/cache@v4)
+      key contains github.sha; a new entry is saved on every run
+
+verdict: BLOCK (4 high, 2 medium, 0 low)
